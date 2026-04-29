@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>global - Platform Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell dashboard-page">
+      <header class="site-header compact-header">
+        <a class="brand" href="index.html" aria-label="global home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <circle cx="16" cy="16" r="13"></circle>
+              <path d="M3 16h26M16 3c4 4 6 8 6 13s-2 9-6 13M16 3c-4 4-6 8-6 13s2 9 6 13"></path>
+            </svg>
+          </span>
+          <span>global</span>
+        </a>
+        <button class="menu-button" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="recruiters.html">For Recruiters</a>
+          <a class="is-active" href="dashboard.html">Platform</a>
+          <a href="index.html">Universities</a>
+          <a href="roadmap.html">Resources</a>
+          <a href="roadmap.html#pricing">Pricing</a>
+          <a class="login-link" href="dashboard.html">Login</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="dashboard-intro">
+          <span class="tape dashboard-tape" aria-hidden="true"></span>
+          <h1>Platform Overview Dashboard</h1>
+          <div class="app-dashboard">
+            <aside class="app-sidebar">
+              <a class="sidebar-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="13"></circle>
+                    <path d="M3 16h26M16 3c4 4 6 8 6 13s-2 9-6 13M16 3c-4 4-6 8-6 13s2 9 6 13"></path>
+                  </svg>
+                </span>
+                global
+              </a>
+              <nav aria-label="Dashboard navigation">
+                <a class="current" href="#"><span class="nav-icon overview-icon"></span>Overview</a>
+                <a href="#"><span class="nav-icon university-icon"></span>Universities</a>
+                <a href="#"><span class="nav-icon students-icon"></span>Students</a>
+                <a href="#"><span class="nav-icon applications-icon"></span>Applications</a>
+                <a href="#"><span class="nav-icon documents-icon"></span>Documents</a>
+                <a href="#"><span class="nav-icon analytics-nav-icon"></span>Analytics</a>
+                <a href="#"><span class="nav-icon reports-icon"></span>Reports</a>
+                <a href="#"><span class="nav-icon settings-icon"></span>Settings</a>
+              </nav>
+            </aside>
+
+            <section class="dashboard-content">
+              <div class="stat-card"><strong>8,450</strong><span>Universities</span></div>
+              <div class="stat-card"><strong>1.2M+</strong><span>Students</span></div>
+              <div class="stat-card"><strong>23,560</strong><span>Applications</span></div>
+              <div class="stat-card"><strong>3,245</strong><span>Recruiters</span></div>
+
+              <article class="analytics-card wide-card">
+                <h2>Applications Overview</h2>
+                <svg class="large-chart" viewBox="0 0 580 260" aria-hidden="true">
+                  <path class="dash-grid" d="M40 30H560M40 80H560M40 130H560M40 180H560M40 230H560"></path>
+                  <path class="axis" d="M40 20V230H560"></path>
+                  <path class="chart-line muted" d="M55 190L100 170L145 120L190 150L235 98L280 142L325 72L370 88L415 130L460 82L505 112L545 72"></path>
+                  <path class="chart-line bright" d="M55 220L100 145L145 158L190 105L235 132L280 70L325 108L370 48L415 92L460 52L505 76L545 35"></path>
+                  <g class="month-labels">
+                    <text x="56" y="252">Jan</text><text x="101" y="252">Feb</text><text x="146" y="252">Mar</text>
+                    <text x="191" y="252">Apr</text><text x="236" y="252">May</text><text x="281" y="252">Jun</text>
+                    <text x="326" y="252">Jul</text><text x="371" y="252">Aug</text><text x="416" y="252">Sep</text>
+                    <text x="461" y="252">Oct</text><text x="506" y="252">Nov</text><text x="545" y="252">Dec</text>
+                  </g>
+                </svg>
+              </article>
+
+              <article class="analytics-card status-card">
+                <h2>Applications by Status</h2>
+                <div class="donut-wrap">
+                  <svg class="donut" viewBox="0 0 160 160" aria-hidden="true">
+                    <circle class="ring ring-base" cx="80" cy="80" r="48"></circle>
+                    <circle class="ring ring-blue" cx="80" cy="80" r="48"></circle>
+                    <circle class="ring ring-green" cx="80" cy="80" r="48"></circle>
+                    <circle class="ring ring-gold" cx="80" cy="80" r="48"></circle>
+                    <circle class="ring ring-rust" cx="80" cy="80" r="48"></circle>
+                  </svg>
+                  <div class="donut-center"><strong>23,560</strong><span>Total</span></div>
+                </div>
+                <ul class="legend-list">
+                  <li><span class="legend blue"></span>Applied</li>
+                  <li><span class="legend green"></span>In Review</li>
+                  <li><span class="legend gold"></span>Interview</li>
+                  <li><span class="legend clay"></span>Offered</li>
+                  <li><span class="legend red"></span>Rejected</li>
+                </ul>
+              </article>
+
+              <article class="analytics-card half-card">
+                <h2>Top Countries</h2>
+                <div class="country-list">
+                  <div><span>India</span><i style="--bar: 88%"></i><em>28%</em></div>
+                  <div><span>China</span><i style="--bar: 62%"></i><em>18%</em></div>
+                  <div><span>Brazil</span><i style="--bar: 50%"></i><em>12%</em></div>
+                  <div><span>Nigeria</span><i style="--bar: 39%"></i><em>8%</em></div>
+                  <div><span>Vietnam</span><i style="--bar: 30%"></i><em>6%</em></div>
+                </div>
+              </article>
+
+              <article class="analytics-card half-card">
+                <h2>Top Programs</h2>
+                <div class="program-list">
+                  <div><span>Computer Science</span><strong>4,256</strong></div>
+                  <div><span>Business Administration</span><strong>3,124</strong></div>
+                  <div><span>Data Science</span><strong>2,875</strong></div>
+                  <div><span>Engineering</span><strong>2,345</strong></div>
+                  <div><span>Medicine</span><strong>1,987</strong></div>
+                </div>
+              </article>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
